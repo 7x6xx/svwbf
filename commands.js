@@ -28,15 +28,15 @@ const TEST_COMMAND = {
 
 // Command containing options
 const CHALLENGE_COMMAND = {
-  name: 'challenge',
-  description: 'Challenge to a match of rock paper scissors',
+  name: 'lookup',
+  description: 'lookup card',
   options: [
     {
       type: 3,
       name: 'object',
-      description: 'Pick your object',
+      description: 'card name',
       required: true,
-      choices: createCommandChoices(),
+//      choices: createCommandChoices(),
     },
   ],
   type: 1,
